@@ -19,6 +19,10 @@ This is a **client only**. It ships no backend, no model keys, and no hosted ser
 
 ## Screenshots
 
+<p align="center">
+  <img src="docs/screenshots/public/tour.gif" width="300" alt="HermesBot — one pass through endpoints, sessions, cron jobs, model picker and themes">
+</p>
+
 <table>
   <tr>
     <td align="center"><img src="docs/screenshots/public/01-sites.jpg" width="210"><br><sub>站点 · Endpoints</sub></td>
