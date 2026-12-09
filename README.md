@@ -90,6 +90,18 @@ utils/models.js enhance.js markdown.js sha256.js theme.js util.js
 - No analytics, no third-party SDKs, no telemetry.
 - WeChat mini programs can't use `wss` sockets on some older base library versions; the chat page degrades to polling.
 
+## Agent skills (free, offline)
+
+The same compression jobs are packaged as agent skills, so Claude Code / Cursor can run them
+directly without opening a page. Free, runs locally, the file never leaves your machine:
+
+- [Shrink PDF to Size](https://www.agensi.io/skills/shrink-pdf-to-size) — hit an exact KB target, pages unchanged
+- [Compress Images Locally](https://www.agensi.io/skills/compress-images-locally) — target-size JPEG/WebP from any input format
+- [Compress Video to a Target Size (Offline)](https://www.agensi.io/skills/compress-video-to-a-target-size-offline) — ffmpeg down to "under 10 MB" for mail and messaging limits
+- [Convert HEIC to JPG (Offline)](https://www.agensi.io/skills/convert-heic-to-jpg-offline) — iPhone HEIC to JPG, EXIF orientation baked in
+
+Storefront: <https://www.agensi.io/creators/witplay-tools>
+
 ## Need it deployed? · 商业支持
 
 The client is free and stays free. What people actually get stuck on is everything around it:
